@@ -1,0 +1,14 @@
+//
+//  Config_Development.xcconfig
+//  NewsBay
+//
+//  Created by Anushka Samarasinghe on 2025-08-31.
+//
+
+//MARK: - Base Url
+API_BASE_URL = dummyjson.com
+PAGINATION_LIMIT = 10
+SEARCH_DEBOUNCE_DELAY = 300
+
+//MARK: - App Name
+APP_NAME = Dev $(PRODUCT_NAME)

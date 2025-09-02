@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "84610EC8-E49C-47C2-8593-713D687BF9D4",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:NewsBay.xcodeproj",
+        "identifier" : "BD4A9DB42E636ECA0020EF3C",
+        "name" : "NewsBayTests"
+      }
+    }
+  ],
+  "version" : 1
+}

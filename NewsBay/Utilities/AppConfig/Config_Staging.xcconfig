@@ -1,0 +1,14 @@
+//
+//  Config_Staging.xcconfig
+//  NewsBay
+//
+//  Created by Anushka Samarasinghe on 2025-08-31.
+//
+
+//MARK: - Base Url
+API_BASE_URL = dummyjson.com
+PAGINATION_LIMIT = 15
+SEARCH_DEBOUNCE_DELAY = 500
+
+//MARK: - App Name
+APP_NAME = Staging $(PRODUCT_NAME)
